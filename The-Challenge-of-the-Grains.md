@@ -10,7 +10,7 @@ Central to drug discovery for pathogenic fungi is the relation between the form 
 
 [A Thorn in the Flesh - a Study of the Pathogenesis of Subcutaneous Infections](http://dx.doi.org/10.1111/j.1365-2230.1989.tb02600.x), R. J. Hay, Clin. Exper. Dermatol. 1989, 14, 407–415. Contains observations on a) mycetoma and intrahyphal growth as an explanation for one aspect of grain formation and b) the use of melanin biosynthesis inhibitors against pigmented fungi which have not been published elsewhere.
 
-# Possible Strategies of Dealing with Grains to Improve Treatment
+# Possible Strategies for Dealing with Grains to Improve Treatment
 
 1. Melanin biosynthesis inhibitors
 
