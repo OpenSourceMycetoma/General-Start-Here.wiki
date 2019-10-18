@@ -12,12 +12,13 @@ Central to drug discovery for pathogenic fungi is the relation between the form 
 
 # Possible Strategies for Dealing with Grains to Improve Treatment
 
-1. Melanin biosynthesis inhibitors
+1. Melanin biosynthesis inhibitors - Perhaps Pyroquilon?? - AMS
 
 
 # Parallels with Other Fungal Infections
 
 Roderick Hay suggested (Feb 2018): formation of arthrospores in dermatophyte infection in the nail keratin which is thought to be one means of frustrating antifungal treatments.
 
+The somewhat common human and animal fungal pathogen _Sporothrix schenckii_ is highly melanized - AMS
 
 
