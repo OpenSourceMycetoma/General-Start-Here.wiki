@@ -28,4 +28,5 @@ Roderick Hay suggested (Feb 2018): formation of arthrospores in dermatophyte inf
 
 The somewhat common human and animal fungal pathogen _Sporothrix schenckii_ is highly melanized - AMS
 
-
+# Correlation between lipophilicity & in vivo efficacy
+![](https://github.com/OpenSourceMycetoma/General-Start-Here/blob/master/Wiki%20Files/Wiki%20Graph.PNG)
