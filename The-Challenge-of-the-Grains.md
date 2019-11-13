@@ -19,8 +19,7 @@ Central to drug discovery for pathogenic fungi is the relation between the form 
 
 # Possible Strategies for Dealing with Grains to Improve Treatment
 
-<strike> 1. Melanin biosynthesis inhibitors - Perhaps Pyroquilon?? - AMS </strike> - Wendy said this was NOT effective in the insect model!
-
+1. Melanin biosynthesis inhibitors were tested in the insect model and only fenoxanil and carproamid were shown to have any benefit 
 
 # Parallels with Other Fungal Infections
 
