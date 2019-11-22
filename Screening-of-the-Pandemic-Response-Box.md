@@ -28,4 +28,4 @@ Twenty antibacterials were found to be active.
 
 The structurally simple sulfonamides MMV1505642, MMV1578890 and MMV233495 exhibited different inhibitory profiles (0.82, 2.41 and 17.14% growth respectively), with the azole-containing compound again exhibiting the higher potency.
 
-The molecules lacking azoles are of potential future interest, for example the antimalarial Tafenoquine (MMV1634402) and MMV1633967.
+The molecules lacking azoles are of potential future interest, for example the antimalarial Tafenoquine (MMV1634402) (isn't this an antimalarial?) and MMV1633967 (what is the MoA/use?).
