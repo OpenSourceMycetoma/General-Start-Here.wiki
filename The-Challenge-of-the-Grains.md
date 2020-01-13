@@ -25,7 +25,7 @@ Central to drug discovery for pathogenic fungi is the relation between the form 
 
 Roderick Hay suggested (Feb 2018): formation of arthrospores in dermatophyte infection in the nail keratin which is thought to be one means of frustrating antifungal treatments.
 
-The somewhat common human and animal fungal pathogen _Sporothrix schenckii_ is highly melanized - AMS
+The somewhat common human and animal fungal pathogen _Sporothrix schenckii_ is somewhat difficult to cure as it oveproduces melanin. [paper](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC97661/)
 
 # Correlation between lipophilicity & in vivo efficacy
 Data compiled in the table below were extracted from the [Master List](https://docs.google.com/spreadsheets/d/1YhK-3i2KwuVabo1GbZSgVjAUbavEICCMKi5v-EhNq80/edit#gid=1872217356) and depicted graphically using Excel.
