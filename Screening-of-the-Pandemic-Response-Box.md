@@ -16,7 +16,7 @@ Some compounds are structurally similar, e.g. MMV1782387 and Carbendazim. Ketoco
 
 ### Antivirals
 
-<img src="https://github.com/OpenSourceMycetoma/General-Start-Here/blob/master/Wiki%20Files/Screens%20Performed/Pandemic%20Box-Antivirals%20.png" align="centre" height="35%" width="35%"> </img>
+<img src="https://github.com/OpenSourceMycetoma/General-Start-Here/blob/master/Wiki%20Files/Screens%20Performed/Pandemic%20Box-Antivirals%20.png" align="centre" height="50%" width="85%"> </img>
 
 Nine antivirals were found to be active. Compared to the antifungals, the antivirals generally have a lower inhibitory potential.
 
