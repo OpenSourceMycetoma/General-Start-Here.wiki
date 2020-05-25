@@ -22,7 +22,7 @@ Nine antivirals were found to be active. Compared to the antifungals, the antivi
 
 ### Antibacterials
 
-<img src="https://github.com/OpenSourceMycetoma/General-Start-Here/blob/master/Wiki%20Files/Screens%20Performed/Pandemic%20Box-%20Antibacterials%20.png" align="centre" height="35%" width="35%"> </img>
+<img src="https://github.com/OpenSourceMycetoma/General-Start-Here/blob/master/Wiki%20Files/Screens%20Performed/Pandemic%20Box-%20Antibacterials%20.png" align="centre" height="50%" width="100%"> </img>
 
 Twenty antibacterials were found to be active.
 
