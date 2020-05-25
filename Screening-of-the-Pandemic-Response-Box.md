@@ -8,7 +8,7 @@ The PRB chemical collection consists of 201 antibacterial, 153 antiviral and 46 
 
 ### Antifungals
 
-<img src="https://github.com/OpenSourceMycetoma/General-Start-Here/blob/master/Wiki%20Files/Screens%20Performed/Pandemic%20Box-%20Antifungals%20.png" align="centre" height="50%" width="90%"> </img>
+<img src="https://github.com/OpenSourceMycetoma/General-Start-Here/blob/master/Wiki%20Files/Screens%20Performed/Pandemic%20Box-%20Antifungals%20.png" align="centre" height="50%" width="100%"> </img>
 
 A total of 17 antifungal agents were active, most belonging to the azole class of drugs. e.g. imidazole (Carbendazim), oxazole (Amorolfine), thiazole (Abafungin), pyrazole (MMV1578560), 1,2,4-triazole (Isavuconazonium) and tetrazole (MMV1634386) rings.
 
