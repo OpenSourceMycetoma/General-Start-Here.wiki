@@ -1,3 +1,7 @@
-This wiki describes everything to do with the background to Open Source Mycetoma (Mycetos). It is being assembled, with content appearing in links to the right of this page.
+This wiki provides a background and overview to the MycetOS project. Follow the links on the right to find out more.
 
-While things here are initially bare, a good background to the disease and the need for this project can be read in the [preprint of the first paper](https://www.biorxiv.org/content/early/2018/02/02/258905) or in Hung Duong's thesis (link coming).
+If you're interested in collaborating with us, head over to [What other molecules] to see projects and ideas we'd like help with, or jump right in and join a monthly meeting [times here](https://github.com/OpenSourceMycetoma/Monthly-zoom-meetings/issues/2). All are welcome!
+
+
+You can also read our first paper [here](https://doi.org/10.1371/journal.pntd.0006437
+). 
