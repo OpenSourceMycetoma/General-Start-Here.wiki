@@ -1,5 +1,4 @@
 ### Background
-[[The Disease - Eumycetoma]]
 
 [[How Eumycetoma is Currently Treated]]
 
