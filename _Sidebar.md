@@ -8,7 +8,7 @@
 
 [[Screening of the Pandemic Response Box]]
 
-[[Series 1 - 6]]
+[[Series and other sources]]
 
 [[Papers and theses]]
 
