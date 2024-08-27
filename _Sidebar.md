@@ -1,10 +1,16 @@
 ### Background
 
-[[How Eumycetoma is Currently Treated]]
+[[Current treatments for eumycetoma]]
 
 [[The Challenge of the Grains]]
 
-### The Discovery of New Hits
+### Current work
 
 [[Screening of the Pandemic Response Box]]
+
+[[Series 1 - 6]]
+
+[[Papers and theses]]
+
+[[Protocols and processes]]
 
