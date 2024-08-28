@@ -16,7 +16,7 @@ Lead identified in 2018 paper above.
 
 ### Series 3 - Phenothiazines 
 
-Repo [here](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines. 
+Repo [here](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines). 
 
 Under active investigation as part of the Breaking Good project. 
 
@@ -26,7 +26,7 @@ Repo [here](https://github.com/OpenSourceMycetoma/series-5-benzimidazoles).
 
 Manuscript in preparation (27 August 2024) and still under active investigation. 
 
-Leads identified here: [Screening the pandemic response box identified benzimidazole carbamates, Olorofim and ravuconazole as promising drug candidates for the treatment of eumycetoma](https://doi.org/10.1371/journal.pntd.0010159)(2022).
+Leads identified here: [Screening the pandemic response box identified benzimidazole carbamates, Olorofim and ravuconazole as promising drug candidates for the treatment of eumycetoma](https://doi.org/10.1371/journal.pntd.0010159) (2022).
 
 ### Series 6 - Ketoximes 
 
@@ -40,4 +40,4 @@ Repo [here](https://github.com/OpenSourceMycetoma/Adjuvant-Screen).
 
 ### Repurposed drugs
 
-Most recent paper: [Superior Anticancer and Antifungal Activities of New Sulfanyl-Substituted Niclosamide Derivatives](https://doi.org/10.3390/biomedicines12071621) (2024)
+Most recent paper: [Superior Anticancer and Antifungal Activities of New Sulfanyl-Substituted Niclosamide Derivatives](https://doi.org/10.3390/biomedicines12071621) (2024).
