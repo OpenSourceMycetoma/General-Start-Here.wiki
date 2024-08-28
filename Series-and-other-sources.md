@@ -1,11 +1,47 @@
-[Series 1 - Fenarimols](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols) - manuscript is prepared and this series is no longer active. 
+[Series 6 - Ketoximes ] - manuscript in preparation 
 
-[Series 2 - 2-Aminothiazoles](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki) - active 
 
-[Series 3 - Phenothiazines](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines) - active 
 
-[Series 5 - Benzimidazoles and benzoxazoles](https://github.com/OpenSourceMycetoma/series-5-benzimidazoles) - active 
+### Series 1 - Fenarimols 
 
-[Series 6 - Ketoximes ](https://github.com/OpenSourceMycetoma/Series-6-Ketoximes) - manuscript in preparation 
+Repo [here](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols). 
 
-[Adjuvants and natural products](https://github.com/OpenSourceMycetoma/Adjuvant-Screen)
+Manuscript is in preparation (27 August, 2024) and series is no longer under active investigation. 
+
+Most recent paper: [Addressing the most neglected diseases through an open research model: The discovery of fenarimols as novel drug candidates for eumycetoma](http://dx.doi.org/10.1371/journal.pntd.0006437) (2018). 
+
+### Series 2 - 2-Aminothiazoles
+
+Repo [here](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki). 
+
+Under active investigation as part of the Breaking Good project. 
+
+Lead identified in 2018 paper above. 
+
+### Series 3 - Phenothiazines 
+
+Repo [here](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines. 
+
+Under active investigation as part of the Breaking Good project. 
+
+### Series 5 - Benzimidazoles and benzoxazoles
+
+Repo [here](https://github.com/OpenSourceMycetoma/series-5-benzimidazoles).
+
+Manuscript in preparation (27 August 2024) and still under active investigation. 
+
+Leads identified here: [Screening the pandemic response box identified benzimidazole carbamates, Olorofim and ravuconazole as promising drug candidates for the treatment of eumycetoma](https://doi.org/10.1371/journal.pntd.0010159)(2022).
+
+### Series 6 - Ketoximes 
+
+Repo [here](https://github.com/OpenSourceMycetoma/Series-6-Ketoximes). 
+
+Manuscript in preparation (27 August 2024).
+
+### Adjuvants and natural products 
+
+Repo [here](https://github.com/OpenSourceMycetoma/Adjuvant-Screen).
+
+### Repurposed drugs
+
+Most recent paper: [Superior Anticancer and Antifungal Activities of New Sulfanyl-Substituted Niclosamide Derivatives](https://doi.org/10.3390/biomedicines12071621) (2024)
