@@ -1,5 +1,8 @@
 # Screening process
 
+<img width="500" src="https://github.com/user-attachments/assets/190d78e5-bf25-45cc-bfb2-7999fc4fcfb2">
+
+
 # In vitro testing 
 
 Compounds of interest are tested at high concentrations (100 uM and 25 uM) and those with sufficient inhibitory activity (> 80% growth is inhibited) are carried through to MIC testing. This tests a concentration range from 16 uM to 0.003 uM. 
