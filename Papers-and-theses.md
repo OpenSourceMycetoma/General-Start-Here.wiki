@@ -4,6 +4,3 @@
 
 # Theses
 
-Hung
-Wilson?
-Dmitrij
