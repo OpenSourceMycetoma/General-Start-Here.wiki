@@ -1,7 +1,3 @@
-[Series 6 - Ketoximes ] - manuscript in preparation 
-
-
-
 ### Series 1 - Fenarimols 
 
 Repo [here](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols). 
