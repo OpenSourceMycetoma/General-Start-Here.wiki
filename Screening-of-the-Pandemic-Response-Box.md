@@ -1,6 +1,6 @@
 ##  Pandemic Response Box
 
-**The work described here has now been published and can be found [here](https://doi.org/10.1371/journal.pntd.0010159).**
+**The work described below has now been published and can be found [here](https://doi.org/10.1371/journal.pntd.0010159).**
 
 The Pandemic Response Box (PRB) is a library of 400 drug-like molecules that target fungal, bacterial and viral pathogens responsible for a diverse range of infectious diseases. The freely-available collection has been created in collaboration between Medicines for Malaria Venture ([MMV](https://www.mmv.org/mmv-open/pandemic-response-box/about-pandemic-response-box)) and Drugs for Neglected Disease Initiative ([DNDi](https://www.dndi.org/diseases-projects/mycetoma/)) in response to the continuously developing epidemics around the world, as well as the absence of effective drugs against the associated infections. The compounds possess high structural diversity and a wide spectrum of action.
 
