@@ -10,8 +10,6 @@ In vitro susceptibility testing for black grain eumycetoma causative agents [(20
 
 Compounds with low MIC values proceed to toxicity testing, described [here](https://github.com/OpenSourceMycetoma/General-Start-Here/issues/12). If compounds are non-toxic to the larvae, they move into efficacy testing. 
 
-The larvae model is initially described in the paper below.
-
-_A Madurella mycetomatis Grain Model in Galleria mellonella Larvae_ [(2015)](https://doi.org/10.1371/journal.pntd.0003926)
+The larvae model is initially described in _A Madurella mycetomatis Grain Model in Galleria mellonella Larvae_ [(2015)](https://doi.org/10.1371/journal.pntd.0003926)
 
 More information on methods can be found in the papers published on screening, found [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Papers-and-theses). 
