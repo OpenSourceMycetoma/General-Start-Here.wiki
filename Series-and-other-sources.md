@@ -4,7 +4,7 @@ Repo [here](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols).
 
 Manuscript is in preparation (27 August, 2024) and series is no longer under active investigation. 
 
-Most recent paper: [Addressing the most neglected diseases through an open research model: The discovery of fenarimols as novel drug candidates for eumycetoma](http://dx.doi.org/10.1371/journal.pntd.0006437) (2018). 
+**Most recent paper**: [Addressing the most neglected diseases through an open research model: The discovery of fenarimols as novel drug candidates for eumycetoma](http://dx.doi.org/10.1371/journal.pntd.0006437) (2018). 
 
 ### Series 2 - 2-Aminothiazoles
 
@@ -40,4 +40,4 @@ Repo [here](https://github.com/OpenSourceMycetoma/Adjuvant-Screen).
 
 ### Repurposed drugs
 
-Most recent paper: [Superior Anticancer and Antifungal Activities of New Sulfanyl-Substituted Niclosamide Derivatives](https://doi.org/10.3390/biomedicines12071621) (2024).
+**Most recent paper**: [Superior Anticancer and Antifungal Activities of New Sulfanyl-Substituted Niclosamide Derivatives](https://doi.org/10.3390/biomedicines12071621) (2024).
