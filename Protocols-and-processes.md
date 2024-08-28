@@ -1,7 +1,8 @@
 # Screening process
 
-<img width="500" src="https://github.com/user-attachments/assets/190d78e5-bf25-45cc-bfb2-7999fc4fcfb2">
-
+<p align="center">
+  <img width="500" src="https://github.com/user-attachments/assets/190d78e5-bf25-45cc-bfb2-7999fc4fcfb2">
+</p>
 
 # In vitro testing 
 
