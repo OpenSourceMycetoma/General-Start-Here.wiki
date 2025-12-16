@@ -1,5 +1,7 @@
 ### Background
 
+[[People]]
+
 [[Current treatments for eumycetoma]]
 
 [[The Challenge of the Grains]]
