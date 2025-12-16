@@ -1,6 +1,6 @@
 MycetOS consists of many different collaborators, with everyone welcome to contribute at whatever level is appropriate for them. 
 
-## Chemists
+# Core scientists
 
 ### Prof. Mat Todd
 
@@ -19,39 +19,39 @@ MycetOS consists of many different collaborators, with everyone welcome to contr
 
 [*University of York, UK*](https://www.york.ac.uk/chemistry/people/rayner-peter/)
 
-> Series 2 and 3 
+> chemical synthesis 
 
 
 ### Dr Shane Wilkinson 
 
 *University of Sydney, AU*
 
-> Series 2 and 7
+> Chemical synthesis 
 
 ### Dr Andrea Vernall
 
 [*University of Otago, NZ*](https://www.otago.ac.nz/chemistry/people/dr-andrea-vernall)
 
-> Series 5 
+> Chemical synthesis 
 
 ### Dr Bernhard Biersack
 
 *University of Bayreuth, DE*
+
+> Chemical synthesis
 
 
 ### Klementine Burrell-Sander 
 
 *PhD candidate at the University of Sydney, AU*
 
-> Series 2 and 7 
+> Chemical synthesis
 
 ### Anthony 
 
 *Unaffiliated*
  
-
-
-## Biologists
+> Chemical synthesis 
 
 ### A. Prof. Wendy van de Sande 
 
@@ -63,6 +63,12 @@ MycetOS consists of many different collaborators, with everyone welcome to contr
 
 *PhD candidate at Erasmus Medical Center, NL*
 
+> biological testing, microbiology
+
 ### Max Hoekstra 
 
 *PhD candidate at Erasmus Medical Center, NL*
+
+> biological testing, microbiology 
+
+# Contributors 
