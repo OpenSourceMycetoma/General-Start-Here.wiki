@@ -19,7 +19,7 @@ MycetOS consists of many different collaborators, with everyone welcome to contr
 
 [*University of York, UK*](https://www.york.ac.uk/chemistry/people/rayner-peter/)
 
-> chemical synthesis 
+> Chemical synthesis 
 
 
 ### Dr Shane Wilkinson 
