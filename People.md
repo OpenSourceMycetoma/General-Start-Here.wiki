@@ -36,15 +36,18 @@ MycetOS consists of many different collaborators, with everyone welcome to contr
 
 ### Dr Bernhard Biersack
 
-University of Bayreuth, DE 
+*University of Bayreuth, DE*
 
 
 ### Klementine Burrell-Sander 
 
-PhD candidate at the University of Sydney, AU
+*PhD candidate at the University of Sydney, AU*
 
 > Series 2 and 7 
 
+### Anthony 
+
+*Unaffiliated*
  
 
 
@@ -58,8 +61,8 @@ PhD candidate at the University of Sydney, AU
 
 ### Dounia el-Yachioui 
 
-PhD candidate at Erasmus Medical Center, NL
+*PhD candidate at Erasmus Medical Center, NL*
 
 ### Max Hoekstra 
 
-PhD candidate at Erasmus Medical Center, NL
+*PhD candidate at Erasmus Medical Center, NL*
