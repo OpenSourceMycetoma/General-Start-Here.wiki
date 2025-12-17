@@ -1,6 +1,6 @@
 MycetOS consists of many different collaborators, with everyone welcome to contribute at whatever level is appropriate for them. 
 
-# Core scientists
+# Core team
 
 ### Prof. Mat Todd
 
