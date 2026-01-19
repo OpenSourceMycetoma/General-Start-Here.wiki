@@ -1,3 +1,5 @@
+_Download these references as a rich text file ([MycetOS papers.rtf](https://github.com/user-attachments/files/24715154/MycetOS.papers.rtf)) or view them in a web browswer ([MycetOS group papers and theses.html](https://github.com/user-attachments/files/24715164/MycetOS.group.papers.and.theses.html))._
+
 # Papers
 
 ## Screening and SAR
