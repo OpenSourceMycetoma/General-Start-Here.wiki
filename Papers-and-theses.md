@@ -21,7 +21,9 @@
 ## Recent reviews
 
 (9)	Yachioui, D. E.; Baltussen, T.; van de Sande, W. W. J. Eumycetoma: Pathogenesis, Current Treatments, and the Search for New Drugs. Appl Microbiol Biotechnol 2025, 109 (1), 187. https://doi.org/10.1007/s00253-025-13580-5.
+
 (10)	Clark, J. E.; Kim, H. Y.; van de Sande, W. W. J.; McMullan, B.; Verweij, P.; Alastruey-Izquierdo, A.; Chakrabarti, A.; Harrison, T. S.; Bongomin, F.; Hay, R. J.; Oladele, R.; Heim, J.; Beyer, P.; Galas, M.; Siswanto, S.; Dagne, D. A.; Roitberg, F.; Gigante, V.; Beardsley, J.; Sati, H.; Alffenaar, J.-W.; Morrissey, C. O. Eumycetoma Causative Agents: A Systematic Review to Inform the World Health Organization Priority List of Fungal Pathogens. Medical Mycology 2024, 62 (6), myae044. https://doi.org/10.1093/mmy/myae044.
+
 (11)	Chandler, D. J.; Bonifaz, A.; van de Sande, W. W. J. An Update on the Development of Novel Antifungal Agents for Eumycetoma. Front. Pharmacol. 2023, 14. https://doi.org/10.3389/fphar.2023.1165273.
 
 ## Further reading 
