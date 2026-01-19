@@ -8,7 +8,7 @@
 
 (3)	Ma, J.; Eadie, K.; Schippers, M.; Fahal, A.; Laleu, B.; Verbon, A.; Sande, W. W. J. van de; Ma, J.; Eadie, K.; Schippers, M.; Fahal, A.; Laleu, B.; Verbon, A.; Sande, W. W. J. van de. Novel Compound MMV1804559 from the Global Health Priority Box Exhibits In Vitro and In Vivo Activity against Madurella Mycetomatis. International Journal of Molecular Sciences 2024, 25 (11). https://doi.org/10.3390/ijms25116227.
 
-(4)	Ma, J.; Veeragoni, D.; Ghosh, H.; Mutter, N.; Barbosa, G.; Webster, L.; Schobert, R.; Sande, W. van de; Dandawate, P.; Biersack, B.; Ma, J.; Veeragoni, D.; Ghosh, H.; Mutter, N.; Barbosa, G.; Webster, L.; Schobert, R.; Sande, W. van de; Dandawate, P.; Biersack, B. Superior Anticancer and Antifungal Activities of New Sulfanyl-Substituted Niclosamide Derivatives. Biomedicines 2024, 12 (7). https://doi.org/10.3390/biomedicines12071621.
+(4)	Ma, J.; Veeragoni, D.; Ghosh, H.; Mutter, N.; Barbosa, G.; Webster, L.; Schobert, R.; Sande, W. van de; Dandawate, P.; Biersack, B. Superior Anticancer and Antifungal Activities of New Sulfanyl-Substituted Niclosamide Derivatives. Biomedicines 2024, 12 (7). https://doi.org/10.3390/biomedicines12071621.
 
 (5)	Lim, W.; Nyuykonge, B.; Eadie, K.; Konings, M.; Smeets, J.; Fahal, A.; Bonifaz, A.; Todd, M.; Perry, B.; Samby, K.; Burrows, J.; Verbon, A.; Sande, W. van de. Screening the Pandemic Response Box Identified Benzimidazole Carbamates, Olorofim and Ravuconazole as Promising Drug Candidates for the Treatment of Eumycetoma. PLOS Neglected Tropical Diseases 2022, 16 (2), e0010159. https://doi.org/10.1371/journal.pntd.0010159.
 
