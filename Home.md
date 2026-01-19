@@ -4,7 +4,11 @@ If you're interested in collaborating with us, head over to [What other molecule
 
 Click [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/People) to learn more about the people involved in MycetOS!
 
-You can also check out papers published by the group and collaborators [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Papers-and-theses).
+CLick [here] to check out papers published by the group and collaborators [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Papers-and-theses).
+
+## Social media
+
+Our LinkedIn page is about to launch - check back soon! *(19.01.2026)*
 
 ## Most recent publications
 
