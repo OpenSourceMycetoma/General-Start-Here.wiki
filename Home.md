@@ -4,7 +4,7 @@ If you're interested in collaborating with us, head over to [What other molecule
 
 Click [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/People) to learn more about the people involved in MycetOS!
 
-CLick [here] to check out papers published by the group and collaborators [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Papers-and-theses).
+CLick [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Papers-and-theses) to check out papers published by the group and collaborators.
 
 ## Social media
 
