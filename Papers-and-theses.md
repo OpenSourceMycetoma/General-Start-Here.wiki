@@ -42,7 +42,12 @@ _Download these references as a rich text file ([MycetOS papers.rtf](https://git
 
 # Theses
 
-(1)	Duong, H. P. Chemistry with the Community: Fenarimols Open-Source Drug Discovery for Eumycetoma and Evaluation of a High School Chemistry Outreach Program. Doctoral thesis, University of Sydney, Sydney, NSW, [2025](https://sydney.primo.exlibrisgroup.com/permalink/61USYD_INST/1c0ug48/alma991032785438705106)
+(1) Lim, W. Managing Mycetoma: Improving Identification and The Search for New Treatment Options. Doctoral thesis, Erasmus University Rotterdam, 2023. (pdf available: [Thesis_Wilson_Full_compressed.pdf](https://github.com/user-attachments/files/24882991/Thesis_Wilson_Full_compressed.pdf)
 
-(2)     Melechov, D. Open Source Mycetoma (MycetOS): Discovery and Development of Antifungal Agents Against the Neglected Mycotic Disease. Doctoral, UCL (University College London), [2024](https://doi.org/10/9/Melechov_10200110_thesis.pdf)
+(2) Melechov, D. Open Source Mycetoma (MycetOS): Discovery and Development of Antifungal Agents Against the Neglected Mycotic Disease. Doctoral thesis, UCL (University College London), [2024](https://doi.org/10/9/Melechov_10200110_thesis.pdf)
 
+(3) Duong, H. P. Chemistry with the Community: Fenarimols Open-Source Drug Discovery for Eumycetoma and Evaluation of a High School Chemistry Outreach Program. Doctoral thesis, University of Sydney, Sydney, NSW, [2025](https://sydney.primo.exlibrisgroup.com/permalink/61USYD_INST/1c0ug48/alma991032785438705106)
+
+(4) Jingyi, MA. (2026). Identification of novel antifungal agents for eumycetoma via an open drug discovery approach. Doctoral
+Thesis, Erasmus University Rotterdam. (pdf available: 
+[Thesis.Jingyi.Ma.pdf](https://github.com/user-attachments/files/24882970/Thesis.Jingyi.Ma.pdf)
