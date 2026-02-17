@@ -14,7 +14,7 @@ A total of 14 compounds were tested *in vivo* in the *G. mellonella* larvae mode
 
 A total of 17 antifungal agents were active, most belonging to the azole class of drugs. e.g. imidazole (Carbendazim), oxazole (Amorolfine), thiazole (Abafungin), pyrazole (MMV1578560), 1,2,4-triazole (Isavuconazonium) and tetrazole (MMV1634386) rings.
 
-Some compounds are structurally similar, e.g. MMV1782387 and Carbendazim. Ketoconazole and Itraconazole is another pair of well known and structurally related drugs sometimes used in the treatment of mycetoma. Furvina and Alexidine are the only antifungal structures in the list without an azole moiety.
+Some compounds are structurally similar, e.g. MMV1782387 and Carbendazim. Ketoconazole and Itraconazole is another pair of well known and structurally related drugs sometimes used in the treatment of mycetoma. Furvina and Alexidine are the only antifungal structures in the list without a nitrogen-containing heterocyclic moiety.
 
 ### Antivirals
 
