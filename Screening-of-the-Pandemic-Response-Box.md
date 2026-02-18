@@ -31,3 +31,5 @@ Twenty antibacterials were found to be active.
 The structurally simple sulfonamides MMV1505642, MMV1578890 and MMV233495 exhibited different inhibitory profiles (0.82, 2.41 and 17.14% growth respectively), with the azole-containing compound again exhibiting the higher potency.
 
 The molecules lacking five membered rings are of potential future interest, for example the antimalarial Tafenoquine (MMV1634402, an antimalarial prophylactic) and MMV1633967 (an [antitubercular agent](https://doi.org/10.1093/jac/dkf075)). 
+
+Compounds closely related to MMV1578897 are being developed as [OpenSourceMycetoma Series 7](https://github.com/OpenSourceMycetoma/Series-7-Salicylanilides/wiki)
