@@ -20,3 +20,4 @@ Amphotericin B can reduce grain formation in mouse _in vivo_ models, and liposom
 
 Olorofim is an orotomide that targets pyrimidine biosynthesis and is therefore of use in fungal infections that are resistant to azoles and amphotericin B. [Read more](http://dx.doi.org/10.1371/journal.pntd.0010159)
 
+New antifungals are [still very much needed](https://doi.org/10.12998/wjcc.v12.i16.2686).
