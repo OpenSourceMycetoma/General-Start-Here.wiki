@@ -8,7 +8,7 @@ CLick [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Paper
 
 ## Social media
 
-Our LinkedIn page is about to launch - check back soon! *(19.01.2026)*
+Our [LinkedIn page](https://www.linkedin.com/company/mycetos) is now active!
 
 ## Most recent publications
 
