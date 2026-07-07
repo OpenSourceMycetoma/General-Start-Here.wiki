@@ -34,9 +34,11 @@ Repo [here](https://github.com/OpenSourceMycetoma/Series-6-Ketoximes).
 
 Manuscript in preparation (27 August 2024).
 
-### Adjuvants and natural products 
+### Series 7 - Salicylanilides
 
-Repo [here](https://github.com/OpenSourceMycetoma/Adjuvant-Screen).
+Repo [here](https://github.com/OpenSourceMycetoma/Series-7-Salicylanilides). 
+
+See README for papers where leads are identified.
 
 ### Repurposed drugs
 
