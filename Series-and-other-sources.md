@@ -2,9 +2,9 @@
 
 Repo [here](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols). 
 
-Manuscript is in preparation (27 August, 2024) and series is no longer under active investigation. 
+Series is no longer under active investigation. 
 
-**Most recent paper**: [Addressing the most neglected diseases through an open research model: The discovery of fenarimols as novel drug candidates for eumycetoma](http://dx.doi.org/10.1371/journal.pntd.0006437) (2018). 
+**Most recent paper**: Structure–Activity Relationships of Fenarimol Analogues with Potent in Vitro and in Vivo Activity against Madurella Mycetomatis, the Main Causative Agent of Mycetoma. RSC Med. Chem. 2025. https://doi.org/10.1039/D5MD00427F.
 
 ### Series 2 - 2-Aminothiazoles
 
@@ -39,6 +39,8 @@ Manuscript in preparation (27 August 2024).
 Repo [here](https://github.com/OpenSourceMycetoma/Series-7-Salicylanilides). 
 
 See README for papers where leads are identified.
+
+Under active investigation as part of the Breaking Good project.
 
 ### Repurposed drugs
 
