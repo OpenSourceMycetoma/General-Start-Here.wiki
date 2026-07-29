@@ -51,3 +51,5 @@ _Download these references as a rich text file ([MycetOS papers.rtf](https://git
 (4) Jingyi, MA. (2026). Identification of novel antifungal agents for eumycetoma via an open drug discovery approach. Doctoral
 Thesis, Erasmus University Rotterdam. (pdf available: 
 [Thesis.Jingyi.Ma.pdf](https://github.com/user-attachments/files/24882970/Thesis.Jingyi.Ma.pdf)
+
+(5) Burrell-Sander, K. J. Developing new antimicrobials for the treatment of tuberculosis and mycetoma through open source drug discovery. Doctoral thesis, University of Sydney, Sydney, NSW, [2026](https://hdl.handle.net/2123/35098)
