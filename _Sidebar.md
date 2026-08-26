@@ -6,6 +6,8 @@
 
 [[The Challenge of the Grains]]
 
+[[How we use GitHub]]
+
 ### Current work
 
 [[Screening of the Pandemic Response Box]]
