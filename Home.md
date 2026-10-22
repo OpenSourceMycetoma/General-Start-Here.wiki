@@ -1,8 +1,12 @@
 This wiki provides a background and overview to the MycetOS project. Follow the links on the right to find out more.
 
-If you're interested in collaborating with us, head over to [What other molecules](https://github.com/OpenSourceMycetoma/What-other-molecules-to-screen) to see projects and ideas we'd like help with, or jump right in and join a monthly meeting ([times and dates here](https://github.com/OpenSourceMycetoma/Monthly-zoom-meetings/issues/2)). All are welcome!
-
 Click [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Papers-and-theses) to check out papers published by the group and collaborators.
+
+If you're interested in collaborating with us, head over to [What other molecules](https://github.com/OpenSourceMycetoma/What-other-molecules-to-screen) to see projects and ideas we'd like help with, or jump right in and join a monthly meeting. All are welcome!
+
+### Monthly meeting calendar
+
+See the roster [here](https://github.com/OpenSourceMycetoma/ARCHIVED_Monthly-zoom-meetings/issues/2) or just check under "Current" in the [Meetings](https://github.com/orgs/OpenSourceMycetoma/projects/4/views/1) tab. 
 
 ## Current status and new updates 
 
@@ -19,12 +23,6 @@ Eumycetoma: Pathogenesis, Current Treatments, and the Search for New Drugs. Appl
 ### Current series 
 
 A more in-depth update can be found [here](https://github.com/OpenSourceMycetoma/General-Start-Here/wiki/Series-and-other-sources).
-
-| [Series 3](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines) | [Series 4](https://github.com/OpenSourceMycetoma/Series-4-MMV675968) | [Series 6](https://github.com/OpenSourceMycetoma/Series-6-Ketoximes) | [Series 7](https://github.com/OpenSourceMycetoma/Series-7-Salicylanilides) | 
-| - | - | - | - |
-| Phenothiazines | | Ketoximes | Salicylanilides |
-| Seeking compounds | Unstarted | Seeking compounds | Seeking compounds |
-
 
 
 
